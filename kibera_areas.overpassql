@@ -1,0 +1,2 @@
+// bbox {b} = -1.336,36.758,-1.293,36.812 (south,west,north,east)
+[out:json][timeout:180];(nwr["place"](-1.336,36.758,-1.293,36.812);relation["boundary"](-1.336,36.758,-1.293,36.812);way["landuse"](-1.336,36.758,-1.293,36.812);relation["landuse"](-1.336,36.758,-1.293,36.812);way["natural"](-1.336,36.758,-1.293,36.812);relation["natural"](-1.336,36.758,-1.293,36.812);way["leisure"~"park|pitch|playground|garden|sports_centre|stadium"](-1.336,36.758,-1.293,36.812);way["boundary"](-1.336,36.758,-1.293,36.812););out geom;
