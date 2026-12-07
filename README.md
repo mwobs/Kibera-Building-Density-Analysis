@@ -4,8 +4,8 @@ Compiled 27 October 2026. Data © OpenStreetMap contributors, ODbL (openstreetma
 ## Contents
 - kibera_osm_2026.gpkg — all layers in one GeoPackage (EPSG:4326). Open directly in QGIS.
 - Kibera_Community_Map.qgs — QGIS 3 project with styling and labels, pointing at the GeoPackage (project CRS EPSG:32737, UTM 37S). Open from inside this folder so the relative path resolves.
-- geojson/ — the same layers as GeoJSON.
-- queries/ — the exact Overpass QL queries used, for re-downloading fresh data.
+- `*.geojson` files (buildings, roads, pois, etc.) — the same layers as GeoJSON.
+- `*.overpassql` files — the exact Overpass QL queries used, for re-downloading fresh data.
 - build_layers.py / print_map.py — the processing and print-rendering scripts (Python, geopandas, matplotlib).
 - QC_report.csv — quality-control checks and known limitations.
 - build_stats.json — feature counts by class.
